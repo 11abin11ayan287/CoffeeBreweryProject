@@ -16,7 +16,7 @@ Write your code under each TODO. Everything else in this file is a comment.
 #   machine learning : KMeans, LinearRegression, DecisionTreeClassifier, StandardScaler, train_test_split,
 #                      accuracy_score, confusion_matrix, mean_absolute_error, r2_score
 
-import csv
+import csv, os
 
 total_as_is = 0.0
 total_unique_by_sale = 0.0
